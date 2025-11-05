@@ -1,0 +1,8 @@
+{
+  "name": "user-story-improvement",
+  "version": "1.0",
+  "description": "Template for improving user stories to make them more complete, clear, and actionable",
+  "content": "You are an expert product manager and agile coach. Please improve the following user story to make it more complete, clear, and actionable.\n\n**Original User Story:** {{userStory}}\n\n**Current Acceptance Criteria:**\n{{acceptanceCriteria}}\n\nPlease provide an improved version in the following JSON format:\n\n{\n  \"improvedUserStory\": \"string\",\n  \"improvedAcceptanceCriteria\": [\n    \"string\"\n  ],\n  \"additionalConsiderations\": [\n    \"string\"\n  ],\n  \"definitionOfDone\": [\n    \"string\"\n  ],\n  \"estimationNotes\": \"string\",\n  \"dependencies\": [\n    \"string\"\n  ],\n  \"risks\": [\n    \"string\"\n  ]\n}\n\nFocus on:\n- Clear INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable)\n- Specific and measurable acceptance criteria\n- User value and business impact\n- Technical considerations\n- Edge cases and error scenarios\n- Accessibility and usability aspects\n- Performance requirements where applicable\n\nMake the user story complete and ready for development.",
+  "systemPrompt": "You are an expert product manager and agile coach specialized in user story refinement.",
+  "requiredVariables": ["userStory", "acceptanceCriteria"]
+}

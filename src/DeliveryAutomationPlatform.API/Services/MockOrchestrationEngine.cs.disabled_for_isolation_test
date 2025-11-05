@@ -1,0 +1,49 @@
+using DeliveryAutomationPlatform.Core.Services;
+
+namespace DeliveryAutomationPlatform.API.Services;
+
+/// <summary>
+/// Mock orchestration engine for development environments
+/// Provides the same interface as OrchestrationEngine but without Azure Service Bus dependency
+/// </summary>
+public class MockOrchestrationEngine : IOrchestrationEngine
+{
+    private readonly ILogger<MockOrchestrationEngine> _logger;
+
+    public MockOrchestrationEngine(ILogger<MockOrchestrationEngine> logger)
+    {
+        _logger = logger;
+    }
+
+    public async Task<string> StartWorkflowAsync(string workflowType, object context)
+    {
+        var workflowId = $"mock_workflow_{Guid.NewGuid():N}";
+        
+        _logger.LogInformation("Mock orchestration engine: Starting workflow {WorkflowType} with ID {WorkflowId}", 
+            workflowType, workflowId);
+        
+        // Simulate workflow processing delay
+        await Task.Delay(10);
+        
+        return workflowId;
+    }
+
+    public async Task PublishEventAsync<T>(T eventData) where T : class
+    {
+        _logger.LogInformation("Mock orchestration engine: Publishing event of type {EventType}", typeof(T).Name);
+        await Task.Delay(5);
+    }
+
+    public async Task<T?> GetProjectStateAsync<T>(string projectId) where T : class
+    {
+        _logger.LogInformation("Mock orchestration engine: Getting project state for {ProjectId}", projectId);
+        await Task.Delay(5);
+        return default(T);
+    }
+
+    public async Task UpdateProjectStateAsync(string projectId, object state)
+    {
+        _logger.LogInformation("Mock orchestration engine: Updating project state for {ProjectId}", projectId);
+        await Task.Delay(5);
+    }
+}

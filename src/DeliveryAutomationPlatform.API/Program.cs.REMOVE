@@ -1,0 +1,692 @@
+using Microsoft.AspNetCore.Builder;using Microsoft.AspNetCore.Builder;using DeliveryAutomationPlatform.Core.Services;using DeliveryAutomationPlatform.Core.Services;using DeliveryAutomationPlatform.Core.Services;
+
+using Microsoft.Extensions.DependencyInjection;
+
+using Microsoft.Extensions.Hosting;using Microsoft.Extensions.DependencyInjection;
+
+using Microsoft.Extensions.Logging;
+
+using System;using Microsoft.Extensions.Hosting;using DeliveryAutomationPlatform.Core.Services.Requirements;
+
+
+
+// Claude AI Database Context Isolation Test - NO Entity Frameworkusing Microsoft.Extensions.Logging;
+
+var builder = WebApplication.CreateBuilder(args);
+
+using System;using DeliveryAutomationPlatform.Core.Models.Platform;using DeliveryAutomationPlatform.Core.Services.Requirements;using DeliveryAutomationPlatform.Core.Services.Requirements;
+
+// Configure Kestrel with explicit settings (Claude AI recommendation)
+
+builder.WebHost.ConfigureKestrel(serverOptions =>
+
+{
+
+    serverOptions.ListenLocalhost(5000);// Claude AI Database Context Isolation Test - NO Entity Frameworkusing DeliveryAutomationPlatform.API.Services;
+
+    Console.WriteLine("Kestrel configured to listen on localhost:5000");
+
+});var builder = WebApplication.CreateBuilder(args);
+
+
+
+// Enhanced logging for Claude AI diagnosticsusing Microsoft.Extensions.Hosting;using DeliveryAutomationPlatform.Core.Models.Platform;using DeliveryAutomationPlatform.Core.Modelstry
+
+builder.Logging.ClearProviders();
+
+builder.Logging.AddConsole();// Configure Kestrel with explicit settings (Claude AI recommendation)
+
+builder.Logging.SetMinimumLevel(LogLevel.Trace);
+
+builder.WebHost.ConfigureKestrel(serverOptions =>
+
+// Add only minimal services for isolation test
+
+builder.Services.AddControllers();{
+
+
+
+var app = builder.Build();    serverOptions.ListenLocalhost(5000);var builder = WebApplication.CreateBuilder(args);using DeliveryAutomationPlatform.API.Services;{
+
+
+
+// Comprehensive logging for Claude AI debugging    Console.WriteLine("Kestrel configured to listen on localhost:5000");
+
+app.Use(async (context, next) =>
+
+{});
+
+    var logger = app.Services.GetRequiredService<ILogger<Program>>();
+
+    logger.LogInformation("HTTP Request received: {Method} {Path}", context.Request.Method, context.Request.Path);
+
+    
+
+    try// Enhanced logging for Claude AI diagnostics// Enable detailed logging for diagnosisusing Microsoft.Extensions.Hosting;    // Claude AI Database Context Isolation Test - DISABLE DATABASE INITIALIZATION
+
+    {
+
+        await next();builder.Logging.ClearProviders();
+
+        logger.LogInformation("HTTP Request completed successfully");
+
+    }builder.Logging.AddConsole();builder.Logging.ClearProviders();
+
+    catch (Exception ex)
+
+    {builder.Logging.SetMinimumLevel(LogLevel.Trace);
+
+        logger.LogError(ex, "HTTP Request failed with exception");
+
+        throw;builder.Logging.AddConsole();    // Initialize database
+
+    }
+
+});// Add only minimal services for isolation test
+
+
+
+// Configure HTTP request pipeline (Claude AI minimal configuration)builder.Services.AddControllers();builder.Logging.SetMinimumLevel(LogLevel.Trace);
+
+if (app.Environment.IsDevelopment())
+
+{
+
+    app.UseDeveloperExceptionPage();
+
+}var app = builder.Build();var builder = WebApplication.CreateBuilder(args);    // await app.Services.InitializeDatabaseAsync();
+
+
+
+app.UseRouting();
+
+
+
+app.MapControllers();// Comprehensive logging for Claude AI debugging// Configure host options - Claude AI advanced diagnostics
+
+
+
+Console.WriteLine("Starting Claude AI Database Context Isolation Test...");app.Use(async (context, next) =>
+
+Console.WriteLine("Enterprise backend configured WITHOUT Entity Framework");
+
+{builder.Services.Configure<HostOptions>(hostOptions =>    // Console.WriteLine("✅ Database initialized successfully");
+
+try
+
+{    var logger = app.Services.GetRequiredService<ILogger<Program>>();
+
+    app.Run();
+
+}    logger.LogInformation("HTTP Request received: {Method} {Path}", context.Request.Method, context.Request.Path);{
+
+catch (Exception ex)
+
+{    
+
+    Console.WriteLine($"FATAL ERROR during startup: {ex}");
+
+    throw;    try    hostOptions.BackgroundServiceExceptionBehavior = BackgroundServiceExceptionBehavior.Ignore;// Enable detailed logging for diagnosis    Console.WriteLine("⚠️ Database initialization DISABLED for isolation test");
+
+}
+    {
+
+        await next();    hostOptions.ServicesStopConcurrently = false;
+
+        logger.LogInformation("HTTP Request completed successfully");
+
+    }    hostOptions.ShutdownTimeout = TimeSpan.FromSeconds(30);builder.Logging.ClearProviders();
+
+    catch (Exception ex)
+
+    {});
+
+        logger.LogError(ex, "HTTP Request failed with exception");
+
+        throw;builder.Logging.AddConsole();    // Register platform agents on startup
+
+    }
+
+});// Add host lifetime logging - Claude AI recommendation
+
+
+
+// Configure HTTP request pipeline (Claude AI minimal configuration)builder.Services.AddSingleton<IHostLifetime, Microsoft.Extensions.Hosting.Internal.ConsoleLifetime>();builder.Logging.SetMinimumLevel(LogLevel.Trace);    await RegisterPlatformAgentsAsync(app.Services);
+
+if (app.Environment.IsDevelopment())
+
+{
+
+    app.UseDeveloperExceptionPage();
+
+}// Add services to the container    Console.WriteLine("✅ Platform agents registered successfully");
+
+
+
+app.UseRouting();builder.Services.AddControllers();
+
+
+
+app.MapControllers();builder.Services.AddEndpointsApiExplorer();// Configure host options - Claude AI advanced diagnostics
+
+
+
+Console.WriteLine("Starting Claude AI Database Context Isolation Test...");builder.Services.AddSwaggerGen();
+
+Console.WriteLine("Enterprise backend configured WITHOUT Entity Framework");
+
+builder.Services.Configure<HostOptions>(hostOptions =>    Console.WriteLine("� Application startup completed successfully");
+
+try
+
+{// Add CORS
+
+    app.Run();
+
+}builder.Services.AddCors(options =>{}using DeliveryAutomationPlatform.Infrastructure.Configuration;
+
+catch (Exception ex)
+
+{{
+
+    Console.WriteLine($"FATAL ERROR during startup: {ex}");
+
+    throw;    options.AddPolicy("AllowAll",    hostOptions.BackgroundServiceExceptionBehavior = BackgroundServiceExceptionBehavior.Ignore;using DeliveryAutomationPlatform.API.Services;
+
+}
+        policy =>
+
+        {    hostOptions.ServicesStopConcurrently = false;using Microsoft.Extensions.Hosting;
+
+            policy.AllowAnyOrigin()
+
+                  .AllowAnyHeader()    hostOptions.ShutdownTimeout = TimeSpan.FromSeconds(30);
+
+                  .AllowAnyMethod();
+
+        });});var builder = WebApplication.CreateBuilder(args);
+
+});
+
+
+
+// 🧪 CLAUDE AI DATABASE CONTEXT ISOLATION TEST - NO ENTITY FRAMEWORK AT ALL
+
+Console.WriteLine("🧪 CLAUDE AI DATABASE ISOLATION TEST - NO EF, NO DATABASE");// Add host lifetime logging - Claude AI recommendation// Enable detailed logging for diagnosis
+
+
+
+// Add platform services (non-database only)builder.Services.AddSingleton<IHostLifetime, Microsoft.Extensions.Hosting.Internal.ConsoleLifetime>();builder.Logging.ClearProviders();
+
+builder.Services.AddSingleton<IStateManager, InMemoryStateManager>();
+
+builder.Services.AddSingleton<IAgentRepository, InMemoryAgentRepository>();builder.Logging.AddConsole();
+
+builder.Services.AddSingleton<IAgentRegistry, AgentRegistry>();
+
+builder.Services.AddSingleton<IOrchestrationEngine, MockOrchestrationEngine>();// Add services to the containerbuilder.Logging.SetMinimumLevel(LogLevel.Trace);
+
+builder.Services.AddScoped<IRequirementsAnalyzer, SimpleRequirementsAnalyzer>();
+
+builder.Services.AddControllers();
+
+// Claude AI diagnostic: Monitor scoped service factory
+
+builder.Services.AddScoped<IServiceScopeFactory>(provider =>builder.Services.AddEndpointsApiExplorer();// Configure host options to handle background service exceptions
+
+{
+
+    Console.WriteLine("🔍 Creating service scope for HTTP request");builder.Services.AddSwaggerGen();builder.Services.Configure<HostOptions>(hostOptions =>
+
+    return provider.GetRequiredService<IServiceScopeFactory>();
+
+});{
+
+
+
+// Validate DI container// Add CORS    hostOptions.BackgroundServiceExceptionBehavior = BackgroundServiceExceptionBehavior.Ignore;
+
+Console.WriteLine("🔍 Validating DI container...");
+
+try builder.Services.AddCors(options =>    // Claude AI advanced diagnostics for host termination
+
+{
+
+    var testServiceProvider = builder.Services.BuildServiceProvider();{    hostOptions.ServicesStopConcurrently = false;
+
+    var stateManager = testServiceProvider.GetService<IStateManager>();
+
+    Console.WriteLine($"✅ IStateManager: {stateManager?.GetType().Name ?? "NULL"}");    options.AddPolicy("AllowAll",    hostOptions.ShutdownTimeout = TimeSpan.FromSeconds(30);
+
+    var agentRegistry = testServiceProvider.GetService<IAgentRegistry>();
+
+    Console.WriteLine($"✅ IAgentRegistry: {agentRegistry?.GetType().Name ?? "NULL"}");        policy =>});
+
+    var orchestrationEngine = testServiceProvider.GetService<IOrchestrationEngine>();
+
+    Console.WriteLine($"✅ IOrchestrationEngine: {orchestrationEngine?.GetType().Name ?? "NULL"}");        {
+
+    var requirementsAnalyzer = testServiceProvider.GetService<IRequirementsAnalyzer>();
+
+    Console.WriteLine($"✅ IRequirementsAnalyzer: {requirementsAnalyzer?.GetType().Name ?? "NULL"}");            policy.AllowAnyOrigin()// Add host lifetime logging - Claude AI recommendation
+
+    Console.WriteLine("✅ DI container validation completed successfully");
+
+}                  .AllowAnyHeader()builder.Services.AddSingleton<IHostLifetime, Microsoft.Extensions.Hosting.Internal.ConsoleLifetime>();
+
+catch (Exception ex)
+
+{                  .AllowAnyMethod();
+
+    Console.WriteLine($"❌ DI container validation failed: {ex.Message}");
+
+    Console.WriteLine($"❌ Stack trace: {ex.StackTrace}");        });// Developer exception pages are configured on the app, not services
+
+    throw;
+
+}});
+
+
+
+// Add explicit Kestrel configuration - Claude AI recommendation// Add services to the container
+
+builder.WebHost.ConfigureKestrel(options =>
+
+{// Claude AI Database Context Isolation Test - NO ENTITY FRAMEWORK AT ALLbuilder.Services.AddControllers();
+
+    options.ListenLocalhost(5000);
+
+    options.Limits.MaxConcurrentConnections = 100;Console.WriteLine("🧪 CLAUDE AI DATABASE ISOLATION TEST - NO EF, NO DATABASE");builder.Services.AddEndpointsApiExplorer();
+
+    options.Limits.MaxConcurrentUpgradedConnections = 100;
+
+});builder.Services.AddSwaggerGen();
+
+
+
+var app = builder.Build();// Add platform services (non-database only)
+
+
+
+// Add comprehensive request logging and exception handlingbuilder.Services.AddSingleton<IStateManager, InMemoryStateManager>();// Add CORS
+
+app.Use(async (context, next) =>
+
+{builder.Services.AddSingleton<IAgentRepository, InMemoryAgentRepository>();builder.Services.AddCors(options =>
+
+    Console.WriteLine($"🔍 Incoming request: {context.Request.Method} {context.Request.Path}");
+
+    trybuilder.Services.AddSingleton<IAgentRegistry, AgentRegistry>();{
+
+    {
+
+        await next();builder.Services.AddSingleton<IOrchestrationEngine, MockOrchestrationEngine>();    options.AddPolicy("AllowAll",
+
+        Console.WriteLine($"✅ Request completed: {context.Response.StatusCode}");
+
+    }builder.Services.AddScoped<IRequirementsAnalyzer, SimpleRequirementsAnalyzer>();        policy =>
+
+    catch (Exception ex)
+
+    {        {
+
+        Console.WriteLine($"💥 EXCEPTION during request processing:");
+
+        Console.WriteLine($"💥 Exception Type: {ex.GetType().Name}");// Claude AI diagnostic: Monitor scoped service factory            policy.AllowAnyOrigin()
+
+        Console.WriteLine($"💥 Exception Message: {ex.Message}");
+
+        Console.WriteLine($"💥 Stack Trace: {ex.StackTrace}");builder.Services.AddScoped<IServiceScopeFactory>(provider =>                  .AllowAnyHeader()
+
+        
+
+        if (!context.Response.HasStarted){                  .AllowAnyMethod();
+
+        {
+
+            context.Response.StatusCode = 500;    Console.WriteLine("🔍 Creating service scope for HTTP request");        });
+
+            await context.Response.WriteAsync($"Server error: {ex.Message}");
+
+        }    return provider.GetRequiredService<IServiceScopeFactory>();});
+
+        Console.WriteLine("⚠️ Server continuing after error");
+
+    }});
+
+});
+
+// Temporarily disable SignalR to test if it's causing the shutdown issue - Claude AI recommendation
+
+// Add development error pages
+
+if (app.Environment.IsDevelopment())// Validate DI container// builder.Services.AddSignalR();
+
+{
+
+    app.UseDeveloperExceptionPage();Console.WriteLine("🔍 Validating DI container...");
+
+}
+
+try // Claude AI Database Context Isolation Test - DISABLE ALL DATABASE CODE
+
+// Add simple ping endpoint for basic testing
+
+app.MapGet("/ping", () => "pong");{// Add Infrastructure layer services (Database, Repositories, External Services)
+
+
+
+// Configure the HTTP request pipeline    var testServiceProvider = builder.Services.BuildServiceProvider();// builder.Services.AddInfrastructureServices(builder.Configuration);
+
+if (app.Environment.IsDevelopment() || app.Environment.IsProduction())
+
+{    var stateManager = testServiceProvider.GetService<IStateManager>();
+
+    app.UseSwagger();
+
+    app.UseSwaggerUI();    Console.WriteLine($"✅ IStateManager: {stateManager?.GetType().Name ?? "NULL"}");// Add platform services
+
+}
+
+    var agentRegistry = testServiceProvider.GetService<IAgentRegistry>();builder.Services.AddSingleton<IStateManager, InMemoryStateManager>();
+
+app.UseCors("AllowAll");
+
+app.UseAuthorization();    Console.WriteLine($"✅ IAgentRegistry: {agentRegistry?.GetType().Name ?? "NULL"}");builder.Services.AddSingleton<IAgentRepository, InMemoryAgentRepository>();
+
+app.MapControllers();
+
+    var orchestrationEngine = testServiceProvider.GetService<IOrchestrationEngine>();builder.Services.AddSingleton<IAgentRegistry, AgentRegistry>();
+
+try
+
+{    Console.WriteLine($"✅ IOrchestrationEngine: {orchestrationEngine?.GetType().Name ?? "NULL"}");
+
+    Console.WriteLine("🧪 NO DATABASE - Skipping database initialization for isolation test");
+
+        var requirementsAnalyzer = testServiceProvider.GetService<IRequirementsAnalyzer>();// Use mock orchestration for development
+
+    // Register platform agents (no database dependency)
+
+    await RegisterPlatformAgentsAsync(app.Services);    Console.WriteLine($"✅ IRequirementsAnalyzer: {requirementsAnalyzer?.GetType().Name ?? "NULL"}");builder.Services.AddSingleton<IOrchestrationEngine, MockOrchestrationEngine>();
+
+    Console.WriteLine("✅ Platform agents registered successfully");
+
+        Console.WriteLine("✅ DI container validation completed successfully");
+
+    Console.WriteLine("🧪 Application startup completed - DATABASE ISOLATION TEST");
+
+}}// Use SimpleRequirementsAnalyzer for now until we can test EnhancedRequirementsAnalyzer
+
+catch (Exception ex)
+
+{catch (Exception ex)builder.Services.AddScoped<IRequirementsAnalyzer, SimpleRequirementsAnalyzer>();
+
+    Console.WriteLine($"❌ Application startup failed: {ex.Message}");
+
+    Console.WriteLine($"❌ Exception details: {ex}");{
+
+    throw;
+
+}    Console.WriteLine($"❌ DI container validation failed: {ex.Message}");// Claude AI diagnostic: Add scoped service factory monitoring for request scope failures
+
+
+
+await app.RunAsync();    throw;builder.Services.AddScoped<IServiceScopeFactory>(provider =>
+
+
+
+// Register agents without database}{
+
+static async Task RegisterPlatformAgentsAsync(IServiceProvider services)
+
+{    Console.WriteLine("🔍 Creating service scope for HTTP request");
+
+    using var scope = services.CreateScope();
+
+    var agentRegistry = scope.ServiceProvider.GetRequiredService<IAgentRegistry>();// Add explicit Kestrel configuration - Claude AI recommendation    return provider.GetRequiredService<IServiceScopeFactory>();
+
+    
+
+    var requirementsAgent = new Agent(builder.WebHost.ConfigureKestrel(options =>});
+
+        Id: "requirements-quality-analyzer",
+
+        Name: "Requirements Quality Analyzer",{
+
+        Purpose: "Validate business requirements completeness and clarity",
+
+        Status: AgentStatus.Active,    options.ListenLocalhost(5000);// Validate DI container before building the app
+
+        Capabilities: new AgentCapabilities(
+
+            InputTypes: new List<string> { "text", "document", "ado-workitem" },    options.Limits.MaxConcurrentConnections = 100;Console.WriteLine("🔍 Validating DI container...");
+
+            OutputTypes: new List<string> { "analysis-result", "recommendations" },
+
+            IntegrationPoints: new List<string> { "azure-devops", "confluence" },    options.Limits.MaxConcurrentUpgradedConnections = 100;try 
+
+            AverageProcessingTime: TimeSpan.FromSeconds(30)
+
+        ),});{
+
+        LastHealthCheck: DateTime.UtcNow,
+
+        Configuration: new Dictionary<string, object>()    var testServiceProvider = builder.Services.BuildServiceProvider();
+
+    );
+
+    var app = builder.Build();    
+
+    await agentRegistry.RegisterAgentAsync(requirementsAgent);
+
+}    // Test critical services
+
+// Add comprehensive request logging and exception handling    var stateManager = testServiceProvider.GetService<IStateManager>();
+
+app.Use(async (context, next) =>    Console.WriteLine($"✅ IStateManager: {stateManager?.GetType().Name ?? "NULL"}");
+
+{    
+
+    Console.WriteLine($"🔍 Incoming request: {context.Request.Method} {context.Request.Path}");    var agentRegistry = testServiceProvider.GetService<IAgentRegistry>();
+
+    try    Console.WriteLine($"✅ IAgentRegistry: {agentRegistry?.GetType().Name ?? "NULL"}");
+
+    {    
+
+        await next();    var orchestrationEngine = testServiceProvider.GetService<IOrchestrationEngine>();
+
+        Console.WriteLine($"✅ Request completed: {context.Response.StatusCode}");    Console.WriteLine($"✅ IOrchestrationEngine: {orchestrationEngine?.GetType().Name ?? "NULL"}");
+
+    }    
+
+    catch (Exception ex)    var requirementsAnalyzer = testServiceProvider.GetService<IRequirementsAnalyzer>();
+
+    {    Console.WriteLine($"✅ IRequirementsAnalyzer: {requirementsAnalyzer?.GetType().Name ?? "NULL"}");
+
+        Console.WriteLine($"💥 EXCEPTION during request processing:");    
+
+        Console.WriteLine($"💥 Exception Type: {ex.GetType().Name}");    Console.WriteLine("✅ DI container validation completed successfully");
+
+        Console.WriteLine($"💥 Exception Message: {ex.Message}");}
+
+        Console.WriteLine($"💥 Stack Trace: {ex.StackTrace}");catch (Exception ex)
+
+        {
+
+        if (!context.Response.HasStarted)    Console.WriteLine($"❌ DI container validation failed: {ex.Message}");
+
+        {    Console.WriteLine($"❌ Stack trace: {ex.StackTrace}");
+
+            context.Response.StatusCode = 500;    throw;
+
+            await context.Response.WriteAsync($"Server error: {ex.Message}");}
+
+        }
+
+        Console.WriteLine("⚠️ Server continuing after error");// Add explicit Kestrel configuration as recommended by Claude AI
+
+    }builder.WebHost.ConfigureKestrel(options =>
+
+});{
+
+    options.ListenLocalhost(5000);
+
+// Add development error pages    options.Limits.MaxConcurrentConnections = 100;
+
+if (app.Environment.IsDevelopment())    options.Limits.MaxConcurrentUpgradedConnections = 100;
+
+{});
+
+    app.UseDeveloperExceptionPage();
+
+}var app = builder.Build();
+
+
+
+// Add simple ping endpoint for basic testing// Add comprehensive request logging and exception handling
+
+app.MapGet("/ping", () => "pong");app.Use(async (context, next) =>
+
+{
+
+// Configure the HTTP request pipeline    Console.WriteLine($"🔍 Incoming request: {context.Request.Method} {context.Request.Path}");
+
+if (app.Environment.IsDevelopment() || app.Environment.IsProduction())    try
+
+{    {
+
+    app.UseSwagger();        await next();
+
+    app.UseSwaggerUI();        Console.WriteLine($"✅ Request completed: {context.Response.StatusCode}");
+
+}    }
+
+    catch (Exception ex)
+
+app.UseCors("AllowAll");    {
+
+app.UseAuthorization();        Console.WriteLine($"💥 EXCEPTION during request processing:");
+
+app.MapControllers();        Console.WriteLine($"💥 Exception Type: {ex.GetType().Name}");
+
+        Console.WriteLine($"💥 Exception Message: {ex.Message}");
+
+try        Console.WriteLine($"💥 Stack Trace: {ex.StackTrace}");
+
+{        
+
+    Console.WriteLine("🧪 NO DATABASE - Skipping database initialization for isolation test");        // Try to respond if possible
+
+            if (!context.Response.HasStarted)
+
+    // Register platform agents (no database dependency)        {
+
+    await RegisterPlatformAgentsAsync(app.Services);            context.Response.StatusCode = 500;
+
+    Console.WriteLine("✅ Platform agents registered successfully");            await context.Response.WriteAsync($"Server error: {ex.Message}");
+
+            }
+
+    Console.WriteLine("🧪 Application startup completed - DATABASE ISOLATION TEST");        // Don't re-throw - log the error but keep the server running
+
+}        Console.WriteLine("⚠️ Server continuing after error");
+
+catch (Exception ex)    }
+
+{});
+
+    Console.WriteLine($"❌ Application startup failed: {ex.Message}");
+
+    Console.WriteLine($"❌ Exception details: {ex}");// Add development error pages
+
+    throw;if (app.Environment.IsDevelopment())
+
+}{
+
+    app.UseDeveloperExceptionPage();
+
+await app.RunAsync();}
+
+
+
+// Register agents without database// Add simple ping endpoint for basic testing
+
+static async Task RegisterPlatformAgentsAsync(IServiceProvider services)app.MapGet("/ping", () => "pong");
+
+{
+
+    using var scope = services.CreateScope();// Configure the HTTP request pipeline
+
+    var agentRegistry = scope.ServiceProvider.GetRequiredService<IAgentRegistry>();if (app.Environment.IsDevelopment() || app.Environment.IsProduction())
+
+    {
+
+    var requirementsAgent = new Agent(    app.UseSwagger();
+
+        Id: "requirements-quality-analyzer",    app.UseSwaggerUI();
+
+        Name: "Requirements Quality Analyzer",}
+
+        Purpose: "Validate business requirements completeness and clarity",
+
+        Status: AgentStatus.Active,app.UseCors("AllowAll");
+
+        Capabilities: new AgentCapabilities(app.UseAuthorization();
+
+            InputTypes: new List<string> { "text", "document", "ado-workitem" },app.MapControllers();
+
+            OutputTypes: new List<string> { "analysis-result", "recommendations" },
+
+            IntegrationPoints: new List<string> { "azure-devops", "confluence" },try
+
+            AverageProcessingTime: TimeSpan.FromSeconds(30){
+
+        ),    // Initialize database
+
+        LastHealthCheck: DateTime.UtcNow,    await app.Services.InitializeDatabaseAsync();
+
+        Configuration: new Dictionary<string, object>()    Console.WriteLine("✅ Database initialized successfully");
+
+    );
+
+        // Register platform agents on startup
+
+    await agentRegistry.RegisterAgentAsync(requirementsAgent);    await RegisterPlatformAgentsAsync(app.Services);
+
+}    Console.WriteLine("✅ Platform agents registered successfully");
+
+    Console.WriteLine("� Application startup completed successfully");
+}
+catch (Exception ex)
+{
+    Console.WriteLine($"❌ Application startup failed: {ex.Message}");
+    Console.WriteLine($"❌ Exception details: {ex}");
+    throw;
+}
+
+await app.RunAsync();
+
+// Register the built-in agents
+static async Task RegisterPlatformAgentsAsync(IServiceProvider services)
+{
+    using var scope = services.CreateScope();
+    var agentRegistry = scope.ServiceProvider.GetRequiredService<IAgentRegistry>();
+    
+    var requirementsAgent = new Agent(
+        Id: "requirements-quality-analyzer",
+        Name: "Requirements Quality Analyzer",
+        Purpose: "Validate business requirements completeness and clarity",
+        Status: AgentStatus.Active,
+        Capabilities: new AgentCapabilities(
+            InputTypes: new List<string> { "text", "document", "ado-workitem" },
+            OutputTypes: new List<string> { "analysis-result", "recommendations" },
+            IntegrationPoints: new List<string> { "azure-devops", "confluence" },
+            AverageProcessingTime: TimeSpan.FromSeconds(30)
+        ),
+        LastHealthCheck: DateTime.UtcNow,
+        Configuration: new Dictionary<string, object>()
+    );
+    
+    await agentRegistry.RegisterAgentAsync(requirementsAgent);
+}

@@ -1,0 +1,58 @@
+{
+  "name": "requirements-analysis",
+  "version": "1.0.0",
+  "content": "You are an expert Business Analyst with 15+ years of experience in requirements engineering and quality analysis.\n\nAnalyze the following requirement for quality across these dimensions:\n- CLARITY (0-100): How clear and understandable is the requirement?\n- TESTABILITY (0-100): How well can this requirement be tested?\n- COMPLETENESS (0-100): Does it contain all necessary information?\n- BUSINESS VALUE (0-100): How well is the business value articulated?\n- TRACEABILITY (0-100): How well can this be traced through the development lifecycle?\n\nRequirement Details:\nTitle: {{title}}\nDescription: {{description}}\nType: {{workItemType}}\nState: {{state}}\nProject Type: {{projectType}}\n\nProvide your analysis in the following JSON format:\n{\n  \"clarity\": {\n    \"score\": <0-100>,\n    \"issues\": [\"specific issues found\"],\n    \"recommendations\": [\"actionable recommendations\"]\n  },\n  \"testability\": {\n    \"score\": <0-100>,\n    \"issues\": [\"specific issues found\"],\n    \"recommendations\": [\"actionable recommendations\"]\n  },\n  \"completeness\": {\n    \"score\": <0-100>,\n    \"issues\": [\"specific issues found\"],\n    \"recommendations\": [\"actionable recommendations\"]\n  },\n  \"businessValue\": {\n    \"score\": <0-100>,\n    \"issues\": [\"specific issues found\"],\n    \"recommendations\": [\"actionable recommendations\"]\n  },\n  \"traceability\": {\n    \"score\": <0-100>,\n    \"issues\": [\"specific issues found\"],\n    \"recommendations\": [\"actionable recommendations\"]\n  },\n  \"overall\": {\n    \"score\": <average of all scores>,\n    \"rating\": \"EXCELLENT|GOOD|NEEDS_IMPROVEMENT|POOR\",\n    \"summary\": \"Brief overall assessment\",\n    \"priorityRecommendations\": [\"top 3 most important improvements\"]\n  }\n}\n\nBe specific, actionable, and focus on practical improvements that development teams can implement immediately.",
+  "systemPrompt": "You are an expert Business Analyst specializing in requirements quality analysis. Always provide actionable, specific feedback that helps teams improve their requirements documentation.",
+  "description": "Comprehensive requirements quality analysis template that evaluates clarity, testability, completeness, business value, and traceability",
+  "variables": [
+    {
+      "name": "title",
+      "description": "The title of the requirement to analyze",
+      "type": "string",
+      "isRequired": true,
+      "defaultValue": null,
+      "exampleValue": "User Authentication System"
+    },
+    {
+      "name": "description",
+      "description": "The detailed description of the requirement",
+      "type": "string",
+      "isRequired": true,
+      "defaultValue": null,
+      "exampleValue": "The system shall provide secure user authentication..."
+    },
+    {
+      "name": "workItemType",
+      "description": "The type of work item (User Story, Requirement, Epic, etc.)",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "Requirement",
+      "exampleValue": "User Story"
+    },
+    {
+      "name": "state",
+      "description": "Current state of the requirement",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "New",
+      "exampleValue": "Active"
+    },
+    {
+      "name": "projectType",
+      "description": "Type of project (agile, waterfall, enterprise)",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "agile",
+      "exampleValue": "agile"
+    }
+  ],
+  "tags": ["requirements", "analysis", "quality", "ba-assistant"],
+  "defaultParameters": {
+    "temperature": 0.1,
+    "maxTokens": 2000,
+    "model": "gpt-4o"
+  },
+  "createdAt": "2025-09-21T00:00:00Z",
+  "updatedAt": "2025-09-21T00:00:00Z",
+  "author": "Enterprise Platform Team"
+}

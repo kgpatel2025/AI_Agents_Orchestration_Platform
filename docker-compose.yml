@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: requirements-analyzer-db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrongPassword123!
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+
+  api:
+    build:
+      context: .
+      dockerfile: src/RequirementsQualityAnalyzer.API/Dockerfile
+    container_name: requirements-analyzer-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=RequirementsAnalyzer;User Id=sa;Password=YourStrongPassword123!;TrustServerCertificate=true;
+    ports:
+      - "5000:80"
+    depends_on:
+      - sqlserver
+
+  frontend:
+    build:
+      context: src/RequirementsQualityAnalyzer.Web
+      dockerfile: Dockerfile
+    container_name: requirements-analyzer-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  sqlserver_data:

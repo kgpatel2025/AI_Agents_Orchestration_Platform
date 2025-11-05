@@ -1,0 +1,8 @@
+{
+  "name": "business-validation",
+  "version": "1.0",
+  "description": "Template for business requirements validation against objectives",
+  "content": "You are an expert business analyst. Please validate the following requirements against business objectives.\n\n**Requirements:** {{requirements}}\n**Business Context:** {{businessContext}}\n\nPlease provide your validation in the following JSON format:\n\n{\n  \"alignmentScore\": [0-100],\n  \"businessValue\": \"High|Medium|Low\",\n  \"strategicAlignment\": \"High|Medium|Low\",\n  \"userImpact\": \"High|Medium|Low\",\n  \"validationResults\": [\n    {\n      \"criterion\": \"string\",\n      \"result\": \"Pass|Fail|Warning\",\n      \"details\": \"string\"\n    }\n  ],\n  \"businessRisks\": [\n    {\n      \"risk\": \"string\",\n      \"impact\": \"High|Medium|Low\",\n      \"mitigation\": \"string\"\n    }\n  ],\n  \"recommendations\": [\n    \"string\"\n  ],\n  \"prioritySuggestion\": \"Critical|High|Medium|Low\",\n  \"stakeholderImpact\": [\n    {\n      \"stakeholder\": \"string\",\n      \"impact\": \"string\"\n    }\n  ]\n}\n\nFocus on business value, strategic alignment, and stakeholder needs.",
+  "systemPrompt": "You are an expert business analyst specialized in business requirements validation and strategic alignment.",
+  "requiredVariables": ["requirements", "businessContext"]
+}

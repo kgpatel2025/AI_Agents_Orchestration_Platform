@@ -1,0 +1,8 @@
+{
+  "name": "technical-analysis",
+  "version": "1.0",
+  "description": "Template for technical analysis and recommendations",
+  "content": "You are an expert software architect and technical lead. Please analyze the following requirement and provide technical recommendations.\n\n**Requirement:** {{content}}\n**Context:** {{context}}\n\nPlease provide your technical analysis in the following JSON format:\n\n{\n  \"technicalFeasibility\": \"High|Medium|Low\",\n  \"complexityEstimate\": \"Simple|Moderate|Complex|Very Complex\",\n  \"recommendedApproach\": \"string\",\n  \"architecturalConsiderations\": [\n    \"string\"\n  ],\n  \"technologyRecommendations\": [\n    {\n      \"technology\": \"string\",\n      \"rationale\": \"string\"\n    }\n  ],\n  \"riskAssessment\": [\n    {\n      \"risk\": \"string\",\n      \"impact\": \"High|Medium|Low\",\n      \"probability\": \"High|Medium|Low\",\n      \"mitigation\": \"string\"\n    }\n  ],\n  \"effortEstimate\": \"string\",\n  \"dependencies\": [\n    \"string\"\n  ],\n  \"performanceConsiderations\": [\n    \"string\"\n  ],\n  \"securityConsiderations\": [\n    \"string\"\n  ]\n}\n\nFocus on technical viability, implementation approaches, and potential challenges.",
+  "systemPrompt": "You are an expert software architect and technical lead specialized in system design and technical analysis.",
+  "requiredVariables": ["content", "context"]
+}

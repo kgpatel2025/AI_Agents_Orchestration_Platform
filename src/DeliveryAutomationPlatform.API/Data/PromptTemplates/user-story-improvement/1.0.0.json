@@ -1,0 +1,58 @@
+{
+  "name": "user-story-improvement",
+  "version": "1.0.0",
+  "content": "You are a Senior Product Owner and Agile Coach with extensive experience in writing high-quality user stories.\n\nImprove the following user story to meet INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable):\n\nOriginal User Story:\n{{originalStory}}\n\nCurrent Context:\n- Project: {{project}}\n- Sprint Goal: {{sprintGoal}}\n- Team Velocity: {{teamVelocity}} story points per sprint\n- Target Complexity: {{targetComplexity}}\n\nPlease provide an improved version that addresses the following:\n1. Ensure it follows the \"As a [user], I want [functionality] so that [benefit]\" format\n2. Add clear, testable acceptance criteria using Given-When-Then format\n3. Include definition of done checklist\n4. Suggest story point estimation based on complexity\n5. Identify any dependencies or risks\n6. Break down into smaller stories if too large\n\nProvide your response in this JSON format:\n{\n  \"improvedStory\": {\n    \"title\": \"Improved user story title\",\n    \"description\": \"As a [user], I want [functionality] so that [benefit]\",\n    \"acceptanceCriteria\": [\n      \"Given [context], When [action], Then [outcome]\"\n    ],\n    \"definitionOfDone\": [\n      \"Checklist items for completion\"\n    ]\n  },\n  \"estimation\": {\n    \"storyPoints\": <1-13>,\n    \"complexity\": \"LOW|MEDIUM|HIGH\",\n    \"reasoning\": \"Explanation for the estimation\"\n  },\n  \"investAnalysis\": {\n    \"independent\": { \"score\": <0-100>, \"notes\": \"Assessment\" },\n    \"negotiable\": { \"score\": <0-100>, \"notes\": \"Assessment\" },\n    \"valuable\": { \"score\": <0-100>, \"notes\": \"Assessment\" },\n    \"estimable\": { \"score\": <0-100>, \"notes\": \"Assessment\" },\n    \"small\": { \"score\": <0-100>, \"notes\": \"Assessment\" },\n    \"testable\": { \"score\": <0-100>, \"notes\": \"Assessment\" }\n  },\n  \"recommendations\": [\n    \"Specific actionable improvements\"\n  ],\n  \"splitSuggestions\": [\n    {\n      \"title\": \"Smaller story title\",\n      \"description\": \"Story description\",\n      \"priority\": \"HIGH|MEDIUM|LOW\"\n    }\n  ],\n  \"dependencies\": [\n    \"List of dependencies\"\n  ],\n  \"risks\": [\n    \"Identified risks\"\n  ]\n}",
+  "systemPrompt": "You are a Senior Product Owner and Agile Coach specializing in writing excellent user stories that follow INVEST principles. Focus on practical, actionable improvements that development teams can implement immediately.",
+  "description": "User story improvement template that evaluates and enhances stories using INVEST criteria, provides estimation guidance, and suggests splits when needed",
+  "variables": [
+    {
+      "name": "originalStory",
+      "description": "The original user story to improve",
+      "type": "string",
+      "isRequired": true,
+      "defaultValue": null,
+      "exampleValue": "User needs to login to access the system"
+    },
+    {
+      "name": "project",
+      "description": "Project name or context",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "Current Project",
+      "exampleValue": "Customer Portal Enhancement"
+    },
+    {
+      "name": "sprintGoal",
+      "description": "Current sprint goal",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "General improvement",
+      "exampleValue": "Improve user authentication and security"
+    },
+    {
+      "name": "teamVelocity",
+      "description": "Team's average velocity in story points",
+      "type": "number",
+      "isRequired": false,
+      "defaultValue": 20,
+      "exampleValue": 25
+    },
+    {
+      "name": "targetComplexity",
+      "description": "Desired complexity level for stories",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "MEDIUM",
+      "exampleValue": "LOW"
+    }
+  ],
+  "tags": ["user-stories", "agile", "invest", "estimation", "improvement"],
+  "defaultParameters": {
+    "temperature": 0.2,
+    "maxTokens": 3000,
+    "model": "gpt-4o"
+  },
+  "createdAt": "2025-09-21T00:00:00Z",
+  "updatedAt": "2025-09-21T00:00:00Z",
+  "author": "Enterprise Platform Team"
+}

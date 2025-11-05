@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!-- Suppress specific warnings for placeholder implementations -->
+    <NoWarn>$(NoWarn);CS1998</NoWarn>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  
+  <!-- Enable nullable reference types -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>

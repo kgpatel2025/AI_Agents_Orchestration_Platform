@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryAutomationPlatform.API", "DeliveryAutomationPlatform.API\DeliveryAutomationPlatform.API.csproj", "{E34004A4-2A38-42A5-9989-6B5EF54F6A7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryAutomationPlatform.Core", "DeliveryAutomationPlatform.Core\DeliveryAutomationPlatform.Core.csproj", "{66CA7F07-A169-47EA-8D36-8FF6673AD1D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryAutomationPlatform.API.Tests", "..\tests\DeliveryAutomationPlatform.API.Tests\DeliveryAutomationPlatform.API.Tests.csproj", "{30F77F99-BD87-4632-ACFE-6C7BC83A4DF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryAutomationPlatform.Core.Tests", "..\tests\DeliveryAutomationPlatform.Core.Tests\DeliveryAutomationPlatform.Core.Tests.csproj", "{CEA7A9C2-D84A-4617-93E9-F0625C3582EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeliveryAutomationPlatform.Infrastructure", "DeliveryAutomationPlatform.Infrastructure\DeliveryAutomationPlatform.Infrastructure.csproj", "{B0FEEB9A-4F41-4B08-A2E3-07BC5A5446F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E34004A4-2A38-42A5-9989-6B5EF54F6A7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E34004A4-2A38-42A5-9989-6B5EF54F6A7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E34004A4-2A38-42A5-9989-6B5EF54F6A7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E34004A4-2A38-42A5-9989-6B5EF54F6A7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66CA7F07-A169-47EA-8D36-8FF6673AD1D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66CA7F07-A169-47EA-8D36-8FF6673AD1D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66CA7F07-A169-47EA-8D36-8FF6673AD1D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66CA7F07-A169-47EA-8D36-8FF6673AD1D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30F77F99-BD87-4632-ACFE-6C7BC83A4DF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30F77F99-BD87-4632-ACFE-6C7BC83A4DF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30F77F99-BD87-4632-ACFE-6C7BC83A4DF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30F77F99-BD87-4632-ACFE-6C7BC83A4DF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEA7A9C2-D84A-4617-93E9-F0625C3582EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEA7A9C2-D84A-4617-93E9-F0625C3582EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEA7A9C2-D84A-4617-93E9-F0625C3582EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEA7A9C2-D84A-4617-93E9-F0625C3582EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0FEEB9A-4F41-4B08-A2E3-07BC5A5446F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0FEEB9A-4F41-4B08-A2E3-07BC5A5446F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0FEEB9A-4F41-4B08-A2E3-07BC5A5446F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0FEEB9A-4F41-4B08-A2E3-07BC5A5446F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

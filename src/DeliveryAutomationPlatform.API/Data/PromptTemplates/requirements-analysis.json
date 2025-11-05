@@ -1,0 +1,8 @@
+{
+  "name": "requirements-analysis",
+  "version": "1.0",
+  "description": "Template for analyzing requirement quality and providing comprehensive assessment",
+  "content": "You are an expert business analyst and requirements engineer. Please analyze the following requirement and provide a comprehensive quality assessment.\n\n**Requirement Type:** {{requirementType}}\n**Content:** {{content}}\n\nPlease provide your analysis in the following JSON format:\n\n{\n  \"qualityScore\": [0-100],\n  \"completeness\": [0-100],\n  \"clarity\": [0-100],\n  \"testability\": [0-100],\n  \"consistency\": [0-100],\n  \"issues\": [\n    {\n      \"type\": \"string\",\n      \"severity\": \"High|Medium|Low\",\n      \"description\": \"string\",\n      \"suggestion\": \"string\"\n    }\n  ],\n  \"recommendations\": [\n    \"string\"\n  ],\n  \"improvementSuggestions\": [\n    \"string\"\n  ]\n}\n\nFocus on:\n- Clarity and specificity of the requirement\n- Completeness of acceptance criteria\n- Testability and measurability\n- Consistency with standard practices\n- Potential ambiguities or gaps\n- Alignment with user needs\n\nBe thorough but concise in your analysis.",
+  "systemPrompt": "You are an expert business analyst and requirements engineer specialized in quality assessment.",
+  "requiredVariables": ["requirementType", "content"]
+}

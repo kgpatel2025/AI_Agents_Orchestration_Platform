@@ -1,0 +1,25 @@
+{
+  "name": "ado-sync-service",
+  "version": "1.0.0",
+  "description": "Automated Azure DevOps to Local Database Sync Service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node test-sync.js"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.2.2",
+    "nodemailer": "^6.9.0",
+    "dotenv": "^16.3.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": ["azure-devops", "sync", "automation", "requirements"],
+  "author": "Requirements Quality Analyzer",
+  "license": "MIT"
+}

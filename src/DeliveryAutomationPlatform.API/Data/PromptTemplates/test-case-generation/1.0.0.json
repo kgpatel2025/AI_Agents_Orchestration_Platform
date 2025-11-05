@@ -1,0 +1,58 @@
+{
+  "name": "test-case-generation",
+  "version": "1.0.0",
+  "content": "You are a Senior Test Engineer and QA Automation Specialist with expertise in creating comprehensive test strategies.\n\nGenerate test cases for the following requirement:\n\nRequirement: {{requirement}}\nAcceptance Criteria: {{acceptanceCriteria}}\nTest Type Focus: {{testType}}\nTechnology Stack: {{techStack}}\nRisk Level: {{riskLevel}}\n\nGenerate comprehensive test cases covering:\n1. Happy path scenarios\n2. Edge cases and boundary conditions\n3. Error handling and negative scenarios\n4. Performance considerations (if applicable)\n5. Security aspects (if applicable)\n\nFor each test case, provide:\n- Clear test objective\n- Detailed steps\n- Expected results\n- Test data requirements\n- Priority level\n- Automation feasibility\n\nProvide your response in this JSON format:\n{\n  \"testStrategy\": {\n    \"approach\": \"Overall testing approach\",\n    \"riskAssessment\": \"Risk analysis for this feature\",\n    \"coverageAreas\": [\"List of areas to test\"]\n  },\n  \"testCases\": [\n    {\n      \"id\": \"TC-001\",\n      \"title\": \"Test case title\",\n      \"objective\": \"What this test validates\",\n      \"priority\": \"HIGH|MEDIUM|LOW\",\n      \"type\": \"FUNCTIONAL|INTEGRATION|E2E|PERFORMANCE|SECURITY|UNIT\",\n      \"preconditions\": [\"Setup requirements\"],\n      \"steps\": [\n        {\n          \"stepNumber\": 1,\n          \"action\": \"Action to perform\",\n          \"expectedResult\": \"Expected outcome\"\n        }\n      ],\n      \"testData\": {\n        \"inputs\": {\"key\": \"value\"},\n        \"expected\": {\"key\": \"value\"}\n      },\n      \"automationLevel\": \"MANUAL|SEMI_AUTOMATED|FULLY_AUTOMATED\",\n      \"estimatedEffort\": \"Time estimate\",\n      \"tags\": [\"relevant tags\"]\n    }\n  ],\n  \"automationRecommendations\": {\n    \"framework\": \"Recommended test framework\",\n    \"tools\": [\"Suggested automation tools\"],\n    \"strategy\": \"Automation approach\",\n    \"priorityTests\": [\"Tests to automate first\"]\n  },\n  \"performanceConsiderations\": {\n    \"metrics\": [\"Key performance metrics to track\"],\n    \"thresholds\": {\"metric\": \"threshold value\"},\n    \"loadScenarios\": [\"Load testing scenarios\"]\n  },\n  \"riskMitigation\": [\n    \"Risk mitigation strategies\"\n  ]\n}\n\nEnsure test cases are specific, actionable, and cover both positive and negative scenarios appropriately for the risk level.",
+  "systemPrompt": "You are a Senior Test Engineer specializing in comprehensive test case design. Focus on creating thorough, actionable test cases that ensure quality while being efficient to execute.",
+  "description": "Comprehensive test case generation template that creates detailed test strategies, functional test cases, automation recommendations, and performance considerations",
+  "variables": [
+    {
+      "name": "requirement",
+      "description": "The requirement or feature to test",
+      "type": "string",
+      "isRequired": true,
+      "defaultValue": null,
+      "exampleValue": "User authentication with multi-factor authentication"
+    },
+    {
+      "name": "acceptanceCriteria",
+      "description": "Acceptance criteria for the requirement",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "No specific criteria provided",
+      "exampleValue": "Given user enters valid credentials, When they submit login form, Then they should be authenticated"
+    },
+    {
+      "name": "testType",
+      "description": "Primary focus for test generation (functional, integration, e2e, performance, security)",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "functional",
+      "exampleValue": "integration"
+    },
+    {
+      "name": "techStack",
+      "description": "Technology stack information",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "Web application",
+      "exampleValue": ".NET Core API with React frontend"
+    },
+    {
+      "name": "riskLevel",
+      "description": "Risk level of the feature (LOW, MEDIUM, HIGH, CRITICAL)",
+      "type": "string",
+      "isRequired": false,
+      "defaultValue": "MEDIUM",
+      "exampleValue": "HIGH"
+    }
+  ],
+  "tags": ["testing", "test-cases", "qa", "automation", "quality-assurance"],
+  "defaultParameters": {
+    "temperature": 0.3,
+    "maxTokens": 4000,
+    "model": "gpt-4o"
+  },
+  "createdAt": "2025-09-21T00:00:00Z",
+  "updatedAt": "2025-09-21T00:00:00Z",
+  "author": "Enterprise Platform Team"
+}
